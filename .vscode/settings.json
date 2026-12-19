@@ -1,0 +1,11 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "coffe",
+            "database": "${workspaceFolder:classwrk11.28}/main.sql"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}
